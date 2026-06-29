@@ -1,0 +1,1 @@
+# hive-udf-replace-vars
